@@ -3,7 +3,7 @@
 Giữ đúng bốn mục dưới đây. Mỗi mục cần ít nhất 80 ký tự văn xuôi. Bảng, tiêu đề và dòng gợi ý không được tính. Thay các dấu `…` ở chỗ cần điền.
 
 Mã số: 2A202604055 (Phạm Quang Huy)
-Link fork GitHub: https://github.com/feedfoot/K5-L2L3-Lab-Day18-PhamQuangHuy-2A202604055-DomainGap-Augmentation
+Link fork GitHub: https://github.com/feedfoot/K5-L2-DAY18-PhamQuangHuy-2A202604055-DomainGapAugmentation
 Nơi train và thiết bị (CPU/GPU): Kaggle, GPU (thiết bị 0), seed 0
 
 ## 1. Dữ liệu và rà nhãn
