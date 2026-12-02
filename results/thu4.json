@@ -1,0 +1,84 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu1 dán thêm người và ô tô cắt từ simulator vào ảnh thật để tăng số người cho lớp person đang yếu.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {},
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_car": 2,
+      "paste_person": 2
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 30
+  },
+  "device": "0",
+  "train_seconds": 64,
+  "labels": "897a394eb8d2",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 14,
+        "fp": 11,
+        "ap50": 36.6,
+        "recall": 58.3,
+        "precision": 56.0
+      },
+      "car": {
+        "support": 105,
+        "tp": 66,
+        "fp": 20,
+        "ap50": 68.5,
+        "recall": 62.9,
+        "precision": 76.7
+      },
+      "all": {
+        "support": 129,
+        "tp": 80,
+        "fp": 31,
+        "ap50": 52.5,
+        "recall": 62.0,
+        "precision": 72.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.2,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 91.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 3,
+        "ap50": 99.6,
+        "recall": 97.9,
+        "precision": 94.0
+      }
+    }
+  }
+}

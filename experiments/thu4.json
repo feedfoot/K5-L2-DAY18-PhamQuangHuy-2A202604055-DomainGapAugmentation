@@ -1,0 +1,17 @@
+{
+  "note": "Từ thu1 dán thêm người và ô tô cắt từ simulator vào ảnh thật để tăng số người cho lớp person đang yếu.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_car": 2,
+    "paste_person": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
